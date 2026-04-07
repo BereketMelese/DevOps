@@ -1,0 +1,22 @@
+{
+  "name": "hello-devops-demo",
+  "version": "1.0.0",
+  "description": "Simple Node.js + Express project for CI/CD demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "devops",
+    "ci",
+    "cd",
+    "express",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
