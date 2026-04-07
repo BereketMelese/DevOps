@@ -60,4 +60,4 @@ This project uses a very simple test in `test.js`:
 - Fail = exit code 1
 
 ---
-This demo is intentionally simple so the team can focus on understanding the **DevOps feedback loop** instead of application complexity.
+This demo is intentionally simple to focus on understanding the **DevOps feedback loop** instead of application complexity.
