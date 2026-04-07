@@ -1,0 +1,9 @@
+{
+  // Keep editor diagnostics focused on this project, not dependency internals.
+  "typescript.tsserver.experimental.enableProjectDiagnostics": false,
+
+  // Reduce background file watching in node_modules for cleaner performance.
+  "files.watcherExclude": {
+    "**/node_modules/**": true
+  }
+}
