@@ -28,4 +28,4 @@ jobs:
 
       # Step 5: Print success message if all previous steps pass
       - name: Success message
-        run: echo "Build and Test Successful"
+        run: echo "CI Pipeline Successful"
