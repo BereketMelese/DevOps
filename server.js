@@ -9,7 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Define the message used by the API response
-const MESSAGE = "Hello DevOps v1";
+const MESSAGE = "Hello DevOps v2";
 
 // API route used by the frontend to fetch the latest message
 app.get("/api/message", (req, res) => {
